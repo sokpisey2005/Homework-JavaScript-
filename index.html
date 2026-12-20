@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+
+        <h2>Student Management</h2>
+
+        <!-- INPUT DATA -->
+        <h3>Input Data</h3>
+
+        <input type="number" id="id" placeholder="Student ID">
+
+        <input type="text" id="name" placeholder="Student Name">
+
+        <input type="number" id="age" placeholder="Student Age">
+
+        <select id="gender">
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+
+        <button id="saveBtn" onclick="addStudent()">
+            Add Student
+        </button>
+
+        <!-- OUTPUT DATA -->
+        <h3>Output Data</h3>
+
+        <button class="export" onclick="exportData()">
+            Export CSV
+        </button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="output"></tbody>
+        </table>
+
+    </div>
+
+    <script src="./javascript.js"></script>
+</body>
+</html>
